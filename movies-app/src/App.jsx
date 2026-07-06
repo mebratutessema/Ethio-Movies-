@@ -1,14 +1,12 @@
 import './App.css'
+import Home from './Components/Home/Home'
 
 function App() {
 
 
   return (
     <>
-    <div>
-      <h1>hello</h1>
-    </div>
-      
+      <Home />
     </>
   )
 }
